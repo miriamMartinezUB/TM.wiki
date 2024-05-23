@@ -13,3 +13,9 @@ detallada.
 # Tareas que dejamos para la f3
 * El fitxer d'entrada ZIP ha de soportar els formats JPEG, GIF o BMP.
 * Afegir docstrings -> eina [Sphinx](https://www.sphinx-doc.org/en/master/) per generar la documentació
+* S’ha de trobar quin set de valors pels paràmetres proposats permet una millor ràtio de
+compressió mantenint una qualitat d’imatge acceptable.
+* En aquest sentit, es desenvoluparan shell scripts per automatitzar aquest procés. L’optimització
+dels paràmetres és realitzarà sobre el fitxer Cubo.zip, disponible al Campus Virtual.
+* També és valorarà que compareu els resultats obtinguts amb el vostre còdec amb els resultats
+que s’ha trobat amb ffmpeg en la sessió pràctica introductòria.
