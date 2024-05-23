@@ -8,6 +8,8 @@ _**document comprimit amb la informació necessària per descodificar el vídeo*
 progress-bar o similar), (2) estadístiques del temps de processat, (3) la ràtio de compressió
 obtinguda i (4) algun indicador de qualitat, com per exemple el PSNR
 (https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio).
+* Implementar un codificador i descodificador amb la metodologia descrita en l’apartat Descripció
+detallada.
 # Tareas que dejamos para la f3
 * El fitxer d'entrada ZIP ha de soportar els formats JPEG, GIF o BMP.
 * Afegir docstrings -> eina [Sphinx](https://www.sphinx-doc.org/en/master/) per generar la documentació
