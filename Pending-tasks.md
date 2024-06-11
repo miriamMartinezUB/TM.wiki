@@ -1,8 +1,8 @@
 # Tareas imprescindibles para f2
 - [ ] Un fitxer de vídeo en un format propi, amb extensió pròpia tipus FourCC
 (http://www.fourcc.org/). Això pot fer-se amb una llibreria estàndard.
-- [ ] ~~El fitxer pot consistir en un contenidor estructurat ZIP que contingui un conjunt d’imatges en
-format JPEG numerades i modificades segons l’algorisme de compressió, juntament amb un~~
+- [x] El fitxer pot consistir en un contenidor estructurat ZIP que contingui un conjunt d’imatges en
+format JPEG numerades i modificades segons l’algorisme de compressió, juntament amb un
 _**document comprimit amb la informació necessària per descodificar el vídeo**_.
 - [ ] El programa ha de proporcionar (1) informació sobre el desenvolupament del procés (tipus
 progress-bar o similar), (2) estadístiques del temps de processat, (3) la ràtio de compressió
