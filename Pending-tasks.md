@@ -6,7 +6,7 @@ format JPEG numerades i modificades segons l’algorisme de compressió, juntame
 _**document comprimit amb la informació necessària per descodificar el vídeo**_.
 - El programa ha de proporcionar 
    - [x] (1) informació sobre el desenvolupament del procés (tipus progress-bar o similar) 
-   - [ ] (2) estadístiques del temps de processat
+   - [x] (2) estadístiques del temps de processat
    - [x] (3) la ràtio de compressió obtinguda
    - [ ] (4) algun indicador de qualitat, com per exemple el PSNR
 (https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio).
