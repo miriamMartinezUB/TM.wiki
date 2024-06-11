@@ -7,7 +7,7 @@ _**document comprimit amb la informació necessària per descodificar el vídeo*
 - El programa ha de proporcionar 
    - [x] (1) informació sobre el desenvolupament del procés (tipus progress-bar o similar) 
    - [ ] (2) estadístiques del temps de processat
-   - [ ] (3) la ràtio de compressió obtinguda
+   - [x] (3) la ràtio de compressió obtinguda
    - [ ] (4) algun indicador de qualitat, com per exemple el PSNR
 (https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio).
 - [x] Implementar un codificador i descodificador amb la metodologia descrita en l’apartat Descripció
