@@ -10,7 +10,7 @@ _**document comprimit amb la informació necessària per descodificar el vídeo*
    - [ ] (3) la ràtio de compressió obtinguda
    - [ ] (4) algun indicador de qualitat, com per exemple el PSNR
 (https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio).
-- [ ] Implementar un codificador i descodificador amb la metodologia descrita en l’apartat Descripció
+- [x] Implementar un codificador i descodificador amb la metodologia descrita en l’apartat Descripció
 detallada.
 # Tareas que dejamos para la f3
 - [x] El fitxer d'entrada ZIP ha de soportar els formats JPEG, GIF o BMP.
